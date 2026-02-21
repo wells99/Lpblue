@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="pt-br" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Gestão & Automação</title>
+    <link rel="shortcut icon" href="/assets/azulw.png" type="image/x-icon">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        neonBlue: '#00E5FF',
+                        darkBg: '#050505',
+                        darkCard: '#0f172a',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #050505;
+            color: #ffffff;
+        }
+
+        .neon-glow {
+            text-shadow: 0 0 10px rgba(0, 229, 255, 0.7), 0 0 20px rgba(0, 229, 255, 0.5);
+        }
+
+        .neon-border {
+            border: 1px solid rgba(0, 229, 255, 0.3);
+            box-shadow: 0 0 15px rgba(0, 229, 255, 0.1);
+        }
+
+        .neon-border:hover {
+            border: 1px solid rgba(0, 229, 255, 0.8);
+            box-shadow: 0 0 20px rgba(0, 229, 255, 0.3);
+            transition: all 0.3s ease;
+        }
+
+        .bg-grid {
+            background-image: radial-gradient(rgba(0, 229, 255, 0.1) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+
+        .glass {
+            background: rgba(15, 23, 42, 0.6);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(0px);
+            }
+
+            50% {
+                transform: translateY(-10px);
+            }
+
+            100% {
+                transform: translateY(0px);
+            }
+        }
+
+        .animate-float {
+            animation: float 4s ease-in-out infinite;
+        }
+    </style>
+</head>
+
+<body class="bg-darkBg font-sans overflow-x-hidden">
+
+    <div class="fixed inset-0 bg-grid -z-10"></div>
+    <div class="fixed top-[-10%] right-[-10%] w-[400px] h-[400px] bg-neonBlue/10 blur-[120px] rounded-full -z-10"></div>
+    <div class="fixed bottom-[-10%] left-[-10%] w-[400px] h-[400px] bg-neonBlue/5 blur-[120px] rounded-full -z-10">
+    </div>
+
+    <nav class="fixed w-full z-50 glass border-b border-white/10">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="text-2xl font-bold font-mono tracking-tighter">
+                <div class="flex items-center space-x-1 justify-center">
+                    <span class="text-white">Well</span><span class="text-neonBlue neon-glow ">|Services</span>
+
+                </div>
+            </div>
+            <div class="hidden md:flex space-x-8 text-sm uppercase tracking-widest font-medium">
+                <a href="#inicio" class="hover:text-neonBlue transition">Início</a>
+                <a href="#servicos" class="hover:text-neonBlue transition">Serviços</a>
+                <a href="#projetos" class="hover:text-neonBlue transition">Projetos</a>
+                <!-- <a href="#sobre" class="hover:text-neonBlue transition">Sobre</a> -->
+            </div>
+            <a href="https://api.whatsapp.com/send/?phone=5585994384127"
+                class=" hidden md:flex md:items-center md:justify-center md:gap-1 px-6 py-2 border border-neonBlue text-neonBlue text-sm font-bold uppercase tracking-widest hover:bg-neonBlue hover:text-black transition duration-300">
+                <i class="fa-brands fa-whatsapp"></i> Contato
+            </a>
+
+
+        </div>
+    </nav>
+
+    <section id="inicio" class="min-h-screen flex items-center px-6">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="text-neonBlue font-mono mb-4 tracking-wider uppercase text-sm">Soluções de Alta Performance
+                </h2>
+                <h1 class="text-5xl md:text-7xl font-extrabold leading-tight mb-6">
+                    Sistemas de Gestão & <span class="text-neonBlue neon-glow">Automação.</span>
+                </h1>
+                <p class="text-gray-400 text-lg mb-8 max-w-lg leading-relaxed">
+                    Desenvolvo ecossistemas digitais personalizados para otimizar suas vendas, gerenciar sua empresa e
+                    automatizar processos complexos.
+                </p>
+                <div class="flex space-x-4">
+                    <button
+                        class="bg-neonBlue text-black px-8 py-4 font-bold rounded-sm hover:brightness-110 transition shadow-[0_0_20px_rgba(0,229,255,0.4)]">
+                        Ver Projetos
+                    </button>
+
+                    <a href="https://api.whatsapp.com/send/?phone=5585994384127">
+
+                        <button
+                            class="border border-white/20 px-8 py-4 font-bold rounded-sm hover:bg-white/5 transition">
+                            Falar no WhatsApp
+                        </button>
+                    </a>
+
+                </div>
+            </div>
+            <div class="relative hidden md:block">
+                <div class="w-full h-[450px] neon-border rounded-2xl overflow-hidden glass animate-float">
+                    <div
+                        class="w-full h-full bg-gradient-to-br from-darkCard to-black flex items-center justify-center p-12">
+                        <i class="fa-solid fa-code text-neonBlue text-9xl opacity-40"></i>
+                    </div>
+                </div>
+                <div class="absolute -bottom-6 -left-6 glass p-4 rounded-lg neon-border">
+                    <p class="text-xs font-mono text-neonBlue uppercase">+50 Sistemas</p>
+                    <p class="text-sm font-bold">Desenvolvidos</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicos" class="py-16 px-6">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-10">
+                <h3 class="text-3xl md:text-4xl font-bold mb-4">O que eu <span class="text-neonBlue">faço</span></h3>
+                <div class="w-20 h-1 bg-neonBlue mx-auto"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="p-8 glass neon-border group">
+                    <div
+                        class="w-14 h-14 bg-neonBlue/10 flex items-center justify-center mb-6 rounded-lg group-hover:bg-neonBlue/30 transition">
+                        <i class="fa-solid fa-chart-line text-neonBlue text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Gestão de Vendas</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Dashboards inteligentes e CRM personalizados para acompanhar cada etapa do seu funil de vendas
+                        em tempo real.
+                    </p>
+                </div>
+
+                <div class="p-8 glass neon-border group">
+                    <div
+                        class="w-14 h-14 bg-neonBlue/10 flex items-center justify-center mb-6 rounded-lg group-hover:bg-neonBlue/30 transition">
+                        <i class="fa-solid fa-robot text-neonBlue text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">Automação RPA</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Elimine tarefas repetitivas. Automatizo integrações entre APIs, planilhas e sistemas legados com
+                        precisão.
+                    </p>
+                </div>
+
+                <div class="p-8 glass neon-border group">
+                    <div
+                        class="w-14 h-14 bg-neonBlue/10 flex items-center justify-center mb-6 rounded-lg group-hover:bg-neonBlue/30 transition">
+                        <i class="fa-solid fa-database text-neonBlue text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-3">ERP Sob Medida</h4>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Sistemas completos para controle de estoque, financeiro e RH, desenhados especificamente para
+                        seu modelo de negócio.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projetos" class="py-8 px-6 bg-black/40">
+        <div class="max-w-7xl mx-auto">
+            <h3 class="text-3xl font-bold mb-12">Projetos em <span class="text-neonBlue">Destaque</span></h3>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 ">
+                <div class="group relative overflow-hidden rounded-lg neon-border aspect-video cursor-pointer">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent z-10"></div>
+                    <div class="w-full h-full bg-slate-900 flex items-center justify-center">
+                        <i class="fa-solid fa-layer-group text-4xl text-white/20"></i>
+                    </div>
+                    <div
+                        class="absolute bottom-0 left-0 p-6 z-20 translate-y-4 group-hover:translate-y-0 transition duration-300">
+                        <span class="text-xs text-neonBlue font-mono uppercase">Web App / CRM</span>
+                        <h5 class="text-xl font-bold">Sistema Interprise</h5>
+                    </div>
+                </div>
+
+                <div class="group relative overflow-hidden rounded-lg neon-border aspect-video cursor-pointer">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent z-10"></div>
+                    <div class="w-full h-full bg-slate-900 flex items-center justify-center">
+                        <i class="fa-solid fa-bolt text-4xl text-white/20"></i>
+                    </div>
+                    <div
+                        class="absolute bottom-0 left-0 p-6 z-20 translate-y-4 group-hover:translate-y-0 transition duration-300">
+                        <span class="text-xs text-neonBlue font-mono uppercase">Automação / API</span>
+                        <h5 class="text-xl font-bold">Automatizar seu Processo</h5>
+                    </div>
+                </div>
+
+                <div class="group relative overflow-hidden rounded-lg neon-border aspect-video cursor-pointer">
+                    <div class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent z-10"></div>
+                    <div class="w-full h-full bg-slate-900 flex items-center justify-center">
+                        <i class="fa-solid fa-layer-group text-4xl text-white/20"></i>
+                    </div>
+                    <div
+                        class="absolute bottom-0 left-0 p-6 z-20 translate-y-4 group-hover:translate-y-0 transition duration-300 ">
+                        <span class="text-xs text-neonBlue font-mono uppercase">Web App / Saas</span>
+                        <h5 class="text-xl font-bold">VagaFit</h5>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="py-20 px-6 border-t border-white/5">
+        <div class="max-w-7xl mx-auto flex flex-col lg:flex-row gap-12 items-left justify-between">
+            <div>
+                <h3 class="text-4xl font-bold mb-6">Vamos escalar seu <br><span class="text-neonBlue neon-glow">negócio
+                        hoje?</span></h3>
+                <p class="text-gray-400 mb-8 max-w-sm">Estou disponível para novos projetos e consultorias de software.
+                </p>
+
+            </div>
+            <div class="glass p-8 neon-border max-w-lg">
+                <form id="contactForm" class="space-y-4">
+                    <input type="text" id="userName" placeholder="Seu Nome"
+                        class="w-full bg-black/40 border border-white/10 p-4 rounded focus:border-neonBlue outline-none transition"
+                        required>
+
+
+                    <textarea id="userMessage" placeholder="Como posso ajudar seu negócio?" rows="4"
+                        class="w-full bg-black/40 border border-white/10 p-4 rounded focus:border-neonBlue outline-none transition"
+                        required></textarea>
+
+                    <button type="submit"
+                        class="w-full bg-neonBlue text-black font-bold py-4 hover:brightness-110 transition">
+                        ENVIAR MENSAGEM
+                    </button>
+                </form>
+
+            </div>
+
+
+    </section>
+
+    <footer>
+        <div class="text-center text-gray-600 text-sm flex flex-col items-center justify-center col-span-2 gap-2 py-2">
+            <div class="flex  items-center justify-center space-x-6">
+                <a href="https://github.com/wells99" class="text-2xl hover:text-neonBlue transition"><i
+                        class="fa-brands fa-github"></i></a>
+                <a href="https://www.instagram.com/wellingtonwww1" class="text-2xl hover:text-neonBlue transition"><i
+                        class="fa-brands fa-instagram"></i></a>
+                <a href="https://api.whatsapp.com/send/?phone=5585994384127"
+                    class="text-2xl hover:text-neonBlue transition"><i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+            &copy; 2026 wellservices.
+            <span>Todos os direitos reservados.</span>
+        </div>
+    </footer>
+
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            const nome = document.getElementById('userName').value;
+            const mensagem = document.getElementById('userMessage').value;
+
+            const meuEmail = "contato@wellservices.online";
+            const assunto = encodeURIComponent(`Contato de ${nome} - Well Services`);
+
+            const corpo = encodeURIComponent(
+                `Olá, meu nome é ${nome}.\n\n` +
+                `Mensagem: ${mensagem}\n\n`
+            );
+
+            window.location.href = `mailto:${meuEmail}?subject=${assunto}&body=${corpo}`;
+        });
+    </script>
+</body>
+
+</html>
